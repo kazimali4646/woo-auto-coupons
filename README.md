@@ -25,7 +25,7 @@ When a cart meets the coupon's restrictions, the coupon is added. WooCommerce's 
 ## Requirements
 
 - Requires: WordPress 6.0+, WooCommerce 7.0+, PHP 7.4+
-- Tested up to: WordPress 6.4
+- Tested up to: WordPress 6.5
 
 ## License
 

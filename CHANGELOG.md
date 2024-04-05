@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.3 - 2024-04-05
+
+- Tested with WordPress 6.5
+
 ## 1.0.2 - 2024-03-25
 
 - Cache auto coupon codes in a transient
