@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.5 - 2024-07-31
+
+- Tested with WordPress 6.6
+
 ## 1.0.4 - 2024-06-04
 
 - Don't re-add a coupon the customer removed
