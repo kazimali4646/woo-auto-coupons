@@ -2,7 +2,7 @@
 /**
  * Plugin Name:          Woo Auto Coupons
  * Description:          Apply WooCommerce coupons automatically when the cart meets the coupon's own rules.
- * Version:              1.0.5
+ * Version:              1.0.6
  * Requires at least:    6.0
  * Requires PHP:         7.4
  * WC requires at least: 7.0
@@ -13,7 +13,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WAC_VERSION', '1.0.5' );
+define( 'WAC_VERSION', '1.0.6' );
 define( 'WAC_META', '_wac_auto_apply' );
 
 add_action( 'plugins_loaded', function () {
