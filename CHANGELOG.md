@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.7 - 2025-02-10
+
+- Respect individual use coupons entered by the customer
+
 ## 1.0.6 - 2024-11-20
 
 - Tested with WordPress 6.7
