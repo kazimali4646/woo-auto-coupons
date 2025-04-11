@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.8 - 2025-04-11
+
+- Declare HPOS and cart blocks compatibility
+
 ## 1.0.7 - 2025-02-10
 
 - Respect individual use coupons entered by the customer
