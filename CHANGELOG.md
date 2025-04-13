@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.0 - 2025-04-13
+
+- Add custom auto-apply message per coupon
+
 ## 1.0.8 - 2025-04-11
 
 - Declare HPOS and cart blocks compatibility
