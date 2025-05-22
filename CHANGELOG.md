@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 - 2025-05-22
+
+- Tested with WordPress 6.8
+
 ## 1.1.0 - 2025-04-13
 
 - Add custom auto-apply message per coupon
